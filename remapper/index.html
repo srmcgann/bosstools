@@ -49,7 +49,7 @@
       
       
       import * as Coordinates from
-      "./coordinates.min.js"
+      "https://srmcgann.github.io/Coordinates/coordinates.min.js"
     
       var l = location.href.toLowerCase().split('url=')
       var url
@@ -96,7 +96,7 @@
       if(l.length>1){
         ambientLight = +location.href.toLowerCase().split('ambientlight=')[1].split('&')[0]
       }else{
-        ambientLight= .4
+        ambientLight= 1
       }
       
       var rendererOptions = {
@@ -198,6 +198,7 @@
       }
       
       window.Draw = () => {
+        renderer.Clear()
         renderer.z = 0
         shapes.forEach(shape => {
           var t = renderer.t
